@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run PdfFlattenerDeduper",
+      "request": "launch",
+      "mainClass": "PdfFlattenerDeduper",
+      "args": ["d:\\0\\", "d:\\1\\"]
+    }
+  ]
+}
